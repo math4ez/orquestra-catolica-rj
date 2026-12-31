@@ -1,0 +1,21 @@
+ORQUESTRA CATÓLICA DO RIO DE JANEIRO (OCRJ)
+Site Oficial — Protótipo Editorial Pronto para Publicação
+=========================================================
+
+COMO ABRIR EM CASA (SEM INSTALAR NADA):
+1. Extraia (descompacte) todo o conteúdo da pasta no seu computador.
+2. Dê um duplo clique no arquivo "index.html" para abrir diretamente no Chrome, Edge, Firefox ou Safari.
+
+IMPORTANTE:
+- Mantenha a pasta "assets" junto com os arquivos "index.html", "styles.css" e "app.js".
+- O QR Code PIX (chave celular +55 21 99588-0289, Maestro Carlos Pimenta) é gerado 100% localmente no próprio site, funcionando inclusive offline, com valores sugeridos ou valor livre.
+- Com acesso à internet, os 19 vídeos oficiais (do acervo OCRJ), as fontes tipográficas e os links para o Instagram (@orquestracatolicarj) e WhatsApp funcionam automaticamente.
+
+ESTRUTURA DOS ARQUIVOS:
+- index.html      -> Estrutura semântica, SEO/Open Graph, JSON-LD, contatos diretos e modais
+- styles.css      -> Visual editorial com trava de paleta (only light), responsividade e Alto Contraste
+- app.js          -> Ciclos Anuais da OCRJ (manutenção zero + link para Instagram), 14 vídeos oficiais, 5 vídeos do
+                     Acordes & Vida, 9 Reels/Comemorações, 15 fotos da Galeria, gerador offline de
+                     QR Code PIX (valor fixo ou livre) e tradução completa (PT / EN / ES)
+- assets/official -> Favicon SVG, logotipo da OCRJ e do Acordes & Vida, foto do Hero na
+                     Sala Cecília Meireles e fotos oficiais otimizadas (site + Instagram 2025/2026)
